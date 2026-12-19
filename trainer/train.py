@@ -182,7 +182,7 @@ for data_name in os.listdir(config_path):
                             help='config file path',
                             default=config_path+"{}".format(data_name))  
         parser.add('--model_name',
-                            default='XGBoost', # CatBoost, LightGBM, and other deep learning models
+                            default='XGBoost', 
                             help="Name of the model that should be trained")
         arguments = parser.parse_args()
         main(arguments)
