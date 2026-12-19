@@ -110,7 +110,6 @@ def main(args, n_seeds=5):
                                     )
         study.optimize(Objective(args, model_name, X_train_val, y_train_val, current_seed),
                     n_trials=args.n_trials,
-                    timeout=36000,
                     gc_after_trial=True, 
                     )
         
